@@ -199,11 +199,9 @@ src/
 
 ## 来源、致谢及许可证
 
-- [Suxiaoqinx/QQMusicapi](https://github.com/Suxiaoqinx/QQMusicapi)：直接参考的 Node.js 版本。目前未在公开仓库中找到明确的软件许可证，完整修改版再分发权限待确认。
+- [Suxiaoqinx/QQMusicapi](https://github.com/Suxiaoqinx/QQMusicapi)
 - [L-1124/QQMusicApi](https://github.com/L-1124/QQMusicApi)：Python 上游项目，当前声明采用 GPL-3.0-or-later。移植及衍生代码应遵守适用的 GPL 条款。
 - [WXRIW/QQMusicDecoder](https://github.com/WXRIW/QQMusicDecoder)：源码注释中注明的 TripleDES 算法参考，采用 [MIT License](https://github.com/WXRIW/QQMusicDecoder/blob/master/LICENSE)，Copyright (c) 2023 WXRIW。
 - [APlayer](https://github.com/DIYgod/APlayer)、[FFmpeg](https://ffmpeg.org/)、[FLAC](https://xiph.org/flac/) 及 npm 依赖的权利归各自作者，适用各自许可证。
-
-当前整理版尚未对整个仓库作出统一开源授权声明。若直接上游作者确认允许按 GPL-3.0-or-later 发布，应在分发前补齐 GPL 全文、适用的第三方许可证和版权通知，保留上游署名并标明修改内容。
 
 本项目不提供任何音乐资源或账号凭证。软件许可证不代表对音乐、歌词、封面或第三方平台内容的使用授权。
