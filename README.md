@@ -1,4 +1,4 @@
-# QQMusic API Enhanced
+# QQMusic API Enhanced / QQ音乐下载
 
 基于 Node.js 和 Koa 的非官方 QQ 音乐 API 与本地 Web 工具，提供歌曲解析、在线试听、登录管理、歌词获取，以及带完整歌曲标签的音频下载。
 
