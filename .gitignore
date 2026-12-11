@@ -1,0 +1,53 @@
+﻿# Account credentials
+credential*.json
+device*.json
+credentials/
+cookies*.json
+tokens*.json
+session*.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private keys
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Dependencies
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.backup
+*.old
+.cache/
+temp/
+tmp/
+
+# Downloaded music
+downloads/
+music/
+*.flac
+*.mp3
+*.m4a
+*.ogg
+*.wav
+*.nac
+
+# Archives
+*.zip
+*.7z
+*.rar
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
