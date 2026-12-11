@@ -4,7 +4,7 @@
 
 本版本基于 [Suxiaoqinx/QQMusicapi](https://github.com/Suxiaoqinx/QQMusicapi) 修改，其核心客户端源自 [L-1124/QQMusicApi](https://github.com/L-1124/QQMusicApi) 的 JavaScript 移植版本。
 
-> 本项目并非腾讯或 QQ 音乐官方产品，仅供本地技术学习与研究。请使用自己的账号，仅获取有权访问和保存的内容，遵守平台服务条款及版权规定。当前版本的完整再分发授权尚待核实，详见文末。
+> 本项目并非腾讯或 QQ 音乐官方产品，仅供本地技术学习与研究。请使用自己的账号，仅获取有权访问和保存的内容，遵守平台服务条款及版权规定。
 
 ## 功能特性
 
